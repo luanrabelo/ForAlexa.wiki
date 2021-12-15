@@ -1,5 +1,3 @@
-# Download [ForAlexa Manual](https://github.com/luanrabelo/ForAlexa/blob/main/Manual/Manual%20ForAlexa%20en-US.pdf) - English
+# Download [ForAlexa Manual](https://github.com/luanrabelo/ForAlexa/blob/main/Manual/Manual_ForAlexa_English.pdf) - English
 
 ***
-
-# Download [ForAlexa Manual](https://github.com/luanrabelo/ForAlexa/blob/main/Manual/Manual%20ForAlexa%20pt-BR.pdf) - Português
